@@ -247,7 +247,7 @@ tzdata==2023.3
 tzlocal==5.0.1
 uc-micro-py==1.0.2
 uri-template==1.2.0
-urllib3==1.26.15
+urllib3==2.6.0
 uvicorn==0.22.0
 validators==0.20.0
 virtualenv==20.23.0
